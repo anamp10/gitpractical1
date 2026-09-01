@@ -4,3 +4,6 @@ Employee ID: 101
 Employee Name: Rahul
 Department: IT
 Designation: Software Developer
+Working Days: 26
+Present Days: 24
+Leave Days: 2
