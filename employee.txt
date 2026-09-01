@@ -7,3 +7,6 @@ Designation: Software Developer
 Working Days: 26
 Present Days: 24
 Leave Days: 2
+Basic Salary: 50000
+Allowances: 10000
+Net Salary: 60000
